@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Fika co-op support for Escape With Pulchra. Loaded only when Fika is installed; see CoopBridge in the main mod. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PulchraCompanion.Fika</AssemblyName>
+    <RootNamespace>PulchraCompanion.Fika</RootNamespace>
+    <SptDir Condition="'$(SptDir)' == ''">D:\SPT</SptDir>
+    <Managed>$(SptDir)\EscapeFromTarkov_Data\Managed</Managed>
+    <!-- Fika is not installed here: the copy the user put aside to check against. -->
+    <FikaDir Condition="'$(FikaDir)' == ''">D:\spt_vaib_mods\Check for compatibility\BepInEx\plugins\Fika</FikaDir>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <Reference><Private>false</Private></Reference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(SptDir)\BepInEx\core\BepInEx.dll</HintPath></Reference>
+    <Reference Include="0Harmony"><HintPath>$(SptDir)\BepInEx\core\0Harmony.dll</HintPath></Reference>
+    <Reference Include="Fika.Core"><HintPath>$(FikaDir)\Fika.Core.dll</HintPath></Reference>
+    <Reference Include="PulchraCompanion"><HintPath>..\client\bin\Release\PulchraCompanion.dll</HintPath></Reference>
+    <Reference Include="Assembly-CSharp"><HintPath>$(Managed)\Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="Comfort"><HintPath>$(Managed)\Comfort.dll</HintPath></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)\UnityEngine.CoreModule.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

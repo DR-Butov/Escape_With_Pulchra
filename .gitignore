@@ -1,0 +1,35 @@
+# Build output
+bin/
+obj/
+dist/
+*.user
+.vs/
+
+# Unity project generated files
+unity/**/Library/
+unity/**/Temp/
+unity/**/Logs/
+unity/**/UserSettings/
+unity/**/Build/
+
+# Game files and decompiled code: never commit
+decomp/
+libs/
+*.bundle
+
+# Third-party character and voice assets: never commit
+assets_private/
+*.blend
+*.blend1
+*.fbx
+*.wav
+*.ogg
+*.mp3
+*.png
+*.jpg
+*.tga
+
+__pycache__/
+
+# Physics lab outputs
+tools/physics_lab/result_*

@@ -1,0 +1,81 @@
+{
+  "Expressions": {
+    "smile": {
+      "Voice": "hideout_smile",
+      "Seconds": 2.5,
+      "Shapes": {
+        "Fac_Mth_L_Up": 0.8, "Fac_Mth_R_Up": 0.8,
+        "Fac_Ebr_L_Relax": 0.6, "Fac_Ebr_R_Relax": 0.6,
+        "Fac_Eye_L_HalfClose": 0.25, "Fac_Eye_R_HalfClose": 0.25
+      }
+    },
+    "laugh": {
+      "Voice": "hideout_laugh",
+      "Seconds": 2.0,
+      "Shapes": {
+        "Fac_Eye_L_Close": 0.8, "Fac_Eye_R_Close": 0.8,
+        "Fac_Mth_L_Up": 1.0, "Fac_Mth_R_Up": 1.0, "Fac_Mth_Aa2": 0.5,
+        "Fac_Ebr_L_Relax": 0.8, "Fac_Ebr_R_Relax": 0.8
+      }
+    },
+    "surprised": {
+      "Voice": "hideout_surprised",
+      "Seconds": 1.8,
+      "Shapes": {
+        "Fac_Eye_L_Open": 1.0, "Fac_Eye_R_Open": 1.0,
+        "Fac_Mth_Oo": 0.7
+      }
+    },
+    "excited": {
+      "Voice": "hideout_excited",
+      "Seconds": 2.5,
+      "Shapes": {
+        "Fac_Eye_L_Open": 0.5, "Fac_Eye_R_Open": 0.5,
+        "Fac_Mth_L_Up": 1.0, "Fac_Mth_R_Up": 1.0, "Fac_Mth_Aa2": 0.4,
+        "Fac_Ebr_L_Relax": 0.5, "Fac_Ebr_R_Relax": 0.5
+      }
+    },
+    "doubt": {
+      "Voice": "hideout_doubt",
+      "Seconds": 1.8,
+      "Shapes": {
+        "Fac_Ebr_L_Angry": 0.5, "Fac_Ebr_R_Sad": 0.5,
+        "Fac_Eye_L_HalfClose": 0.35,
+        "Fac_Mth_L_Down": 0.4, "Fac_Mth_R_In": 0.3
+      }
+    },
+    "embarrassed": {
+      "Voice": "hideout_embarrassed",
+      "Seconds": 2.2,
+      "Shapes": {
+        "Fac_Ebr_L_Sad": 0.7, "Fac_Ebr_R_Sad": 0.7,
+        "Fac_Eye_L_HalfClose": 0.45, "Fac_Eye_R_HalfClose": 0.45,
+        "Fac_Mth_L_Up": 0.3, "Fac_Mth_R_Up": 0.3
+      }
+    },
+    "pet": {
+      "Voice": "hideout_purr",
+      "Seconds": 3.6,
+      "Talks": false,
+      "Shapes": {
+        "Fac_Eye_L_Close": 1.0, "Fac_Eye_R_Close": 1.0,
+        "Fac_Mth_L_Up": 0.7, "Fac_Mth_R_Up": 0.7,
+        "Fac_Ebr_L_Relax": 0.8, "Fac_Ebr_R_Relax": 0.8
+      }
+    }
+  },
+  "GreetingVoice": "hideout_greeting",
+  "GreetingExpression": "smile",
+  "TalkShape": "Fac_Mth_AaTalk",
+  "TalkGain": 1.5,
+  "TalkMax": 0.7,
+  "LookExpressions": ["smile", "laugh", "excited", "doubt", "embarrassed"],
+  "LookSeconds": 1.5,
+  "LookAngle": 10,
+  "LookDistance": 4,
+  "LookCooldown": 25,
+  "SurpriseExpression": "surprised",
+  "SurpriseDistance": 1.3,
+  "SurpriseSpeed": 2.5,
+  "SurpriseCooldown": 40
+}

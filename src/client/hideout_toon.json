@@ -1,0 +1,17 @@
+{
+  "_Exposure": 1.0,
+  "_MaxBrightness": 3.0,
+  "_LightKnee": 1.0,
+  "_Ambient": 0.55,
+  "_ShadowColor": [0.72, 0.62, 0.70, 1.0],
+  "_ShadowEdge": 0.05,
+  "_ShadowSoftness": 0.06,
+  "_ThresholdWeight": 0.6,
+  "_SpecStrength": 0.6,
+  "_SpecPower": 40,
+  "_RimStrength": 0.25,
+  "_RimWidth": 0.25,
+  "_RimColor": [1.0, 0.95, 0.9, 1.0],
+  "_OutlineColor": [0.35, 0.28, 0.30, 1.0],
+  "_OutlineWidth": 0.0012
+}

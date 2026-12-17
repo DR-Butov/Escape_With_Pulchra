@@ -1,0 +1,190 @@
+{
+  "raid_start": [
+    "I’m with you. Try not to die ahead of time—it would ruin my whole day.",
+    "Working together? Fine. We’ll discuss payment once we get out.",
+    "Fine, I’ll work with you. At least until I get tired.",
+    "Rabotaem! Or however you folks put it..."
+  ],
+  "order_follow": [
+    "I’m following you.",
+    "Alright, I’ll stay close.",
+    "I’m already catching up. Don’t go too far ahead."
+  ],
+  "order_hold": [
+    "I'm standing here. Be calm, I'll cover you.",
+    "Taking up my position. No one will get past here unnoticed.",
+    "Got it, I’m holding this spot."
+  ],
+  "order_scout": [
+    "I’ll take a look. Wait for news.",
+    "I’ll go scout things out. Don’t get bored while I’m gone.",
+    "I’ll go check. Just make sure you don’t run off yourself."
+  ],
+  "order_check_body": [
+    "Let me see what he has on him.",
+    "I’ll check the corpse. The dead are always more willing to share.",
+    "I’m on my way. I hope he was richer than he looked."
+  ],
+  "order_loot": [
+    "I’ll see what’s there.",
+    "I’ll take a look. If I find anything of value, half is mine."
+  ],
+  "loot_taken": [
+    "Took: {items}.",
+    "Took along: {items}. Might come in handy.",
+    "Found: {items}."
+  ],
+  "loot_empty": [
+    "There's nothing to take here.",
+    "Empty, nothing worthwhile.",
+    "There's only useless rubbish here."
+  ],
+  "loot_full": [
+    "My backpack is already full; take some of this stuff.",
+    "I’m packed to the brim.",
+    "I can’t fit anything else.",
+    "I’m already carrying too much; take some of it off my hands."
+  ],
+  "loot_none": [
+    "There’s nothing to search nearby.",
+    "I don’t see anything here that can be searched.",
+    "Doesn’t look like there’s anything here."
+  ],
+  "inventory_open": [
+    "Fine, take whatever you want.",
+    "Here. Just leave the weapons for me.",
+    "Just don't take too long."
+  ],
+  "inventory_far": [
+    "Come a bit closer; I can't pass it to you like this.",
+    "I can't reach you—come over here.",
+    "I can't hand you anything from where I am; come closer.",
+    "You're too far away."
+  ],
+  "autoloot_on": [
+    "Alright, I’ll search everything along the way.",
+    "As you say—I’ll take anything that isn’t nailed down."
+  ],
+  "autoloot_off": [
+    "Alright, I won't touch anything without an order.",
+    "Well, if you insist..."
+  ],
+  "heal_start": [
+    "Let me patch things up—just a second.",
+    "Cover up, I’m bandaging.",
+    "Need to treat this wound.",
+    "Wait a moment while I bandage myself up."
+  ],
+  "heal_splint": [
+    "I am applying a splint."
+  ],
+  "no_body": [
+    "I don't see a corpse. Are you sure it's here?",
+    "What corpse? There's no one here.",
+    "But there's no one here... Are you sure that injector was safe?"
+  ],
+  "no_path": [
+    "I can't get through there. Turning back.",
+    "No way through. Heading back."
+  ],
+  "timeout": [
+    "It takes me too long to get there—to get back to you.",
+    "I’m just wasting time. I’m heading back."
+  ],
+  "scout_clear": [
+    "It’s clean here. I don’t see anyone.",
+    "Empty—just dust and silence. Heading back.",
+    "No one here. It’s almost disappointing."
+  ],
+  "scout_contact": [
+    "There are opponents here: {count}. Stay alert.",
+    "I see enemies, {count}. Get over here, weapons at the ready."
+  ],
+  "body_report": [
+    "Here are {items}.",
+    "Look what I found: {items}.",
+    "Not bad. He has {items} with him."
+  ],
+  "body_empty": [
+    "Empty. Someone got there before us.",
+    "Nothing useful. Just wasted time.",
+    "Either he decided to just go for a walk, or someone has already been here."
+  ],
+  "enemy_scav": [
+    "Spotted a scav! It’s {dir}, {distance} m away.",
+    "A scav—{dir}, {distance} m. I’ll take care of it.",
+    "Look, a scav: {dir}, {distance} m away."
+  ],
+  "enemy_pmc": [
+    "Contact, PMC: {dir}, {distance} m!",
+    "PMC, {dir}, {distance} m. Looks dangerous.",
+    "I see an operative: {dir}, {distance} m. Be careful."
+  ],
+  "enemy_boss": [
+    "That's a boss: {dir}, {distance} m. Don't stick your neck out!",
+    "Bad news: {enemy}, {dir}, {distance} m."
+  ],
+  "enemy_other": [
+    "Enemy, {dir}, {distance} m.",
+    "Contact: {dir}, {distance} m!"
+  ],
+  "enemy_killed": [
+    "Done.",
+    "One down.",
+    "{enemy} won't be bothering anyone else.",
+    "Minus one. Don't mention it.",
+    "Came, saw, conquered."
+  ],
+  "hit": [
+    "I’ve been hit!",
+    "Ow! I’ve been hit!",
+    "They’re shooting at me!",
+    "I’m under fire!"
+  ],
+  "heavily_wounded": [
+    "I’m in bad shape. I won’t last much longer like this.",
+    "I’ve been hit hard! Cover me!",
+    "I’m ‘WIA’! Or whatever you call it...",
+    "Argh, I’ve been severely wounded!"
+  ],
+  "friendly_fire": [
+    "Hey! I’m on your side, in case you forgot.",
+    "Do that again, and I’ll fire back.",
+    "Watch where you’re shooting!",
+    "Clean your sight!"
+  ],
+  "status": [
+    "Health {hp}%, ammo in store: {ammo}. Mode: {order}. I see enemies nearby: {visible}."
+  ],
+  "idle": [
+    "Quiet here. I don't like it.",
+    "If we make it out of here, drinks are on you.",
+    "Watch your step, not me.",
+    "All quiet for now. You can count on me.",
+    "Man, I miss home...",
+    "I wonder how Bernice is doing.",
+    "Hey, you know, back when I was... Never mind...",
+    "You still owe me some mint, remember?",
+    "You wouldn't believe how much better the fish in New Eridu is compared to this local canned crap...",
+    "How did you people let things get this bad?",
+    "I hope not every city in this world looks like this?",
+    "You know, there's... something about all this.",
+    "Never thought my skills as an Outskirts mercenary would come in handy in a place like this. You do know what the Outskirts are, right?",
+    "Yeah... when I dreamed of living in a city, I had something a little different in mind...",
+    "Patrolling Tarkov really makes you miss the Outer Ring...",
+    "I think this is the most depressing place in the world. And not just this one.",
+    "You should visit New Eridu someday. Somehow, anyhow. It's only fair.",
+    "Hey, so we're basically the 'Sons of the Bear' now, huh?",
+    "I'll definitely have to find something for my tail. It's so dirty and dusty around here.",
+    "Oh, and stop calling me a cat. I'm a Thiren. Thi-ren. Got it?",
+    "Some of the stuff around here could fetch a pretty decent price back in my world..."
+  ],
+  "death": [
+    "It seems... I can go no further...",
+    "Damn... It hurts... so much...",
+    "I should have run away... while I still could...",
+    "I... don't want to...",
+    "Is this... it...?",
+    "I never imagined... it would end... like this..."
+  ]
+}
