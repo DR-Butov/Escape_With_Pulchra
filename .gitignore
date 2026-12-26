@@ -33,3 +33,4 @@ __pycache__/
 
 # Physics lab outputs
 tools/physics_lab/result_*
+unity/**/build.log
